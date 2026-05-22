@@ -998,7 +998,7 @@ class Admin_user_management extends Admin_site
 
         if ((int)$user_id !== 1) {
             // only set email if not main admin account
-            $this->db->Execute("update $this->userdata_table set email=?", [$user_info['email']]);
+            $this->db->Execute("update $this->userdata_table set email=? where id=?", [$user_info['email'], $user_id]);
         }
 
         if ($user_info['apply_to_all_email']) {
