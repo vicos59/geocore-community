@@ -8,10 +8,10 @@
 		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
 
 		{head_html}
-		
+
 		<!--  This loads the RSS feed  -->
 		<link rel="alternate" type="application/rss+xml" title="Newest Listing Feed" href="rss_listings.php" />
-		
+
 		{include file='head_common.tpl'}
 		<script src="js/modernizr-2.6.2.min.js"></script>
 		<script>Modernizr.load({ test: Modernizr.mq('only all'),nope:'{external file="css/old_ie.css"}'});</script>
@@ -26,8 +26,7 @@
 				<!-- MAIN CONTENTS OF PAGE -->
 				{body_html}
 			</div>
-			
-			{include file='footer.tpl'}
 		</div>
+		{include file='footer.tpl'}
 	</body>
 </html>
