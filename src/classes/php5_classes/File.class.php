@@ -530,7 +530,12 @@ class geoFile
             $dir .= '/';
         }
 
-        $fileList = array_diff(scandir($dir, $sorting_order), self::$_ignoreFiles);
+        $files = scandir($dir, $sorting_order);
+        if ($files === false) {
+            $fileList = [];
+        } else {
+        $fileList = array_diff($files, self::$_ignoreFiles);
+        }
 
         $list = array();
         foreach ($fileList as $file) {
